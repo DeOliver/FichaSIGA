@@ -1,5 +1,5 @@
 const linhagem = [
-"Argan","Aslan","Anserin","Anubyr","Auroke","Avarin", "Boghran‎",
+"Argan","Aslan","Anserin","Anubyr","Auroke","Avarin","Boghran‎",
 "Dhampiro","Drakar","Elfen","Fada","Gajarin","Hellrog",
 "Humano","Ikan","Leporídeo","Licarin","NanDhur",
 "NanZhur","Mamba","Metadílio","Miraj","Retornado","Sylvano","Tarog","Thar",
