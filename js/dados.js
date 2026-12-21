@@ -1,5 +1,5 @@
 const linhagem = [
-"Argan","Aslan","Anserin","Anubyr","Auroke","Avarin",
+"Argan","Aslan","Anserin","Anubyr","Auroke","Avarin", "Boghan",
 "Dhampiro","Drakar","Elfen","Fada","Gajarin","Hellrog",
 "Humano","Ikan","Leporídeo","Licarin","NanDhur",
 "NanZhur","Mamba","Metadílio","Mirath","Retornado","Sylvano","Tarog","Thar",
@@ -22,9 +22,9 @@ const classe = [
 "Híbrida/Lutador",
 "Híbrida/Alquimista",
 "Híbrida/Sentinela",
-"Híbrida/Primalista",
+"Híbrida/Metamorfo",
 "Híbrida/Haxarim",
-"Híbrida/Tecnomante",
+"Híbrida/Inquisidor",
 "Mística/Arcanista",
 "Mística/Xamã",
 "Mística/Mago de Sangue",
@@ -32,7 +32,7 @@ const classe = [
 "Mística/Sacerdote",
 "Mística/Bruxo",
 "Mística/Rúnico",
-"Mística/Telepata"
+"Mística/Psiônico"
 
 ];
 
