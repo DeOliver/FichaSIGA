@@ -13,9 +13,9 @@ const dadosCastas = {
     "Híbrida/Lutador": { pv: 15, pe: 6 },
     "Híbrida/Alquimista": { pv: 12, pe: 6 },
     "Híbrida/Sentinela": { pv: 14, pe: 6 },
-    "Híbrida/Primalista": { pv: 13, pe: 6 },
+    "Híbrida/Metamorfo": { pv: 13, pe: 6 },
     "Híbrida/Haxarim": { pv: 13, pe: 6 },
-    "Híbrida/Tecnomante": { pv: 14, pe: 6 },
+    "Híbrida/Inquisidor": { pv: 14, pe: 6 },
 
     "Mística/Arcanista": { pv: 12, pe: 10 },
     "Mística/Xamã": { pv: 13, pe: 7 },
@@ -24,7 +24,7 @@ const dadosCastas = {
     "Mística/Sacerdote": { pv: 13, pe: 4 },
     "Mística/Bruxo": { pv: 10, pe: 12 },
     "Mística/Rúnico": { pv: 14, pe: 8 },
-    "Mística/Telepata": { pv: 12, pe: 6 }
+    "Mística/Psiônico": { pv: 12, pe: 6 }
 
 };
 
