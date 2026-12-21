@@ -21,7 +21,7 @@ const bonusLinhagens = {
     NanZhur: { fixo: { res: 2, von: -1 } },
     Mamba: { fixo: { for: 2, von: -1 } },
     Metadílio: { fixo: { agi: 1, pre: 1, for: -1 } },
-    Mirath: { fixo: { agi: 1, int: 1 } },
+    Miraj: { fixo: { agi: 1, int: 1 } },
     Retornado: { fixo: { res: 1, for: 1, agi: -1 } },
     Sylvano: { fixo: { agi: 2, int: -1 } },
     Tarog: { fixo: { for: 2, von: -1 } },
