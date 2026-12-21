@@ -2,7 +2,7 @@ const linhagem = [
 "Argan","Aslan","Anserin","Anubyr","Auroke","Avarin", "Boghran‎",
 "Dhampiro","Drakar","Elfen","Fada","Gajarin","Hellrog",
 "Humano","Ikan","Leporídeo","Licarin","NanDhur",
-"NanZhur","Mamba","Metadílio","Mirath","Retornado","Sylvano","Tarog","Thar",
+"NanZhur","Mamba","Metadílio","Miraj","Retornado","Sylvano","Tarog","Thar",
 "Temah","Tuanak","Uriel","Urvolg","Vaporúrgico_Grande", "Vaporúrgico_Pequeno", "Vok","Yullen"
 ];
 
