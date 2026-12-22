@@ -22,28 +22,28 @@ function atualizarCombate(){
     Number(document.getElementById("armadura").value) || 0;
 
     document.getElementById("ataque_cac").value =
-    `2d6 + ${forca}`;
+    `D6 x ${forca}`;
 
     document.getElementById("ataque_dist").value =
-    `2d6 + ${agi}`;
+    `D6 x ${agi}`;
 
     document.getElementById("ataque_mag_int").value =
-    `2d6 + ${intel}`;
+    `D6 x ${intel}`;
 
     document.getElementById("ataque_mag_von").value =
-    `2d6 + ${von}`;
+    `D6 x ${von}`;
 
     document.getElementById("ataque_mag_pre").value =
-    `2d6 + ${pre}`;
+    `D6 x ${pre}`;
 
     document.getElementById("evasao").value =
-    `2d6 + ${agi}`;
+    `D6 x ${agi}`;
 
     document.getElementById("defesaf").value =
-    8 + res + armadura;
+    3,5 * res + armadura;
 
     document.getElementById("defesam").value =
-    8 + von;
+    3,5 * von;
 
     document.getElementById("impulso").value =
     "1d12";
