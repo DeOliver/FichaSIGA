@@ -6,7 +6,7 @@ const bonusLinhagens = {
     Anubyr: { fixo: { agi: 2, int: -1 } },
     Auroke: { fixo: { res: 2, int: -1 } },
     Avarin: { fixo: { agi: 2, res: -1 } },
-    Boghran: { fixo: { von: 1, res: 1, for: -1 } },
+    Boghran: { fixo: { von: 1, agi: 1, for: -1 } },
     Dhampiro: { fixo: { pre: 1, res: 1, von: -1 } },
     Drakar: { fixo: { for: 1, agi: 1, von: -1 } },
     Elfen: { fixo: { int: 1, for: -1 } },
